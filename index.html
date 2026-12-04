@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUNAR · WoW 3.3.5a Private · Estação Gratuita</title>
+  <meta name="description" content="LUNAR External + Addon para World of Warcraft 3.3.5a (Wrath of the Lich King) private server. Estação gratuita, rogue Combat, teleport e combo Blade Flurry + Killing Spree.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">◆</span>
+        <span class="brand-text">LUNAR <em>external</em></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#baixar">Baixar</a>
+        <a href="#como-usar">Como usar</a>
+        <a href="#talento">Talento</a>
+        <a href="#deteccao">Detecção</a>
+        <a href="#politica">Política</a>
+      </nav>
+      <a class="btn btn-small" href="downloads/lunar-external.zip" download>Baixar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <span class="badge">ESTAÇÃO GRATUITA</span>
+        <h1>LUNAR <span>EXTERNAL</span></h1>
+        <p class="hero-sub">World of Warcraft 3.3.5a · Wrath of the Lich King · Private Server</p>
+        <p class="hero-lead">
+          External + addon para <strong>rogue Combat</strong>. Sem injeção, sem hook.
+          Teleport atrás do alvo, combo <strong>Blade Flurry + Killing Spree</strong> automático
+          e HUD limpo. Feito para servidores privados 3.3.5a (build 12340).
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="downloads/lunar-external.zip" download data-download>
+            ⬇ Baixar o pacote
+          </a>
+          <a class="btn btn-ghost" href="#como-usar">Como usar</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3.3.5a</b><span>build 12340</span></div>
+          <div><b>20/51/0</b><span>Combat rogue</span></div>
+          <div><b>100%</b><span>gratuito</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#sobre" aria-label="descer">▾</a>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">O PROJETO</span>
+          <h2>External de verdade, addon nativo.</h2>
+          <p>O LUNAR não injeta DLL, não hooka teclado e não altera o executável do jogo.
+            Ele conversa com o cliente por leitura/escrita de memória via <code>ntdll</code>
+            e usa um addon leve como HUD e ponte de clique.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="ico">◈</div>
+            <h3>External</h3>
+            <p>Leitura/escrita com <code>NtReadVirtualMemory</code>/<code>NtWriteVirtualMemory</code>.
+              Sem injeção, sem hooks globais, sem driver. O servidor não vê o processo.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ico">◇</div>
+            <h3>Addon LunarBridge</h3>
+            <p>HUD com stealth, Shadowstep, cooldown de Blade Flurry/Killing Spree e alvo.
+              Botão TELEPORT que só sinaliza o painel; o addon não teleporta.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ico">✦</div>
+            <h3>Multi-servidor</h3>
+            <p>Cadeia estática do 3.3.5a com fallback pelo object manager.
+              Vários clientes abertos? O painel fica no cliente rogue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="baixar" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">DOWNLOAD + ATIVAÇÃO</span>
+          <h2>Pacote completo, chave pública.</h2>
+          <p>Baixe o ZIP, extraia, ative com a chave abaixo e aceite a política.
+            A licença é local e vinculada à sua máquina — nada é enviado para a internet.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card card-download reveal">
+            <div class="dl-head">
+              <div>
+                <span class="tag">RELEASE</span>
+                <h3>lunar-external.zip</h3>
+              </div>
+              <span class="dl-size">198 KB</span>
+            </div>
+            <ul class="check">
+              <li>Painel external + HUD (<code>panel.py</code>)</li>
+              <li>Addon <code>LunarBridge</code> (HUD + TELEPORT)</li>
+              <li>Pasta <code>ativacao</code> + política</li>
+              <li>Instalador do addon + README</li>
+            </ul>
+            <a class="btn btn-gold btn-block" href="downloads/lunar-external.zip" download data-download>
+              ⬇ Baixar o pacote
+            </a>
+            <p class="fine">Requisitos: Windows, Python 3.13, <code>pip install pymem pillow</code>,
+              WoW 3.3.5a aberto e um rogue. SHA256:
+              <code class="sha">DE8E067976680D98B7A9DD9400A7757D681E397FF9F778501497FA0174C2606F</code></p>
+          </article>
+
+          <article class="card card-key reveal">
+            <span class="tag">CHAVE PÚBLICA</span>
+            <h3>Ativação gratuita</h3>
+            <p>Use esta chave no painel junto com um nome de usuário e o aceite da política.</p>
+            <div class="key-box">
+              <code id="key">LUNAR-SSYA-DE46-B4KF</code>
+              <button class="copy" id="copyKey" type="button" aria-label="copiar chave">copiar</button>
+            </div>
+            <ul class="check">
+              <li>Chave gratuita e pública</li>
+              <li>Licença local (sem servidor de licença)</li>
+              <li>Vinculada à máquina na ativação</li>
+            </ul>
+            <p class="fine">A chave sozinha não instala nada: o download é o ZIP acima.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-usar" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">PASSO A PASSO</span>
+          <h2>Do ZIP ao primeiro teleport.</h2>
+          <p>Leva menos de 5 minutos. Faça na ordem.</p>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span>01</span><div><h3>Baixe e extraia</h3><p>Baixe o <code>lunar-external.zip</code> e extraia em uma pasta sua (não rode de dentro do ZIP).</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Instale o Python</h3><p>Python 3.13 com “Add to PATH”. Depois, no terminal: <code>pip install pymem pillow</code>.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Instale o addon</h3><p>Rode <code>instalar_addon.bat</code> ou arraste a pasta do WoW sobre ele. Alternativa: copie <code>addon/LunarBridge</code> para <code>Interface\AddOns\</code>.</p></div></li>
+          <li class="reveal"><span>04</span><div><h3>Ative o painel</h3><p>Abra <code>iniciar_painel.bat</code>. Digite usuário + a chave pública, marque o aceite da política e clique <strong>ATIVAR</strong>.</p></div></li>
+          <li class="reveal"><span>05</span><div><h3>No jogo</h3><p>Digite <code>/reload</code>. O frame do addon aparece no centro. <code>/lunar</code> mostra/esconde.</p></div></li>
+          <li class="reveal"><span>06</span><div><h3>Calibre uma vez</h3><p>No painel: <code>ctrl+alt+8</code> e clique uma vez no botão <strong>TELEPORT</strong> do addon. O frame é fixo; não precisa repetir.</p></div></li>
+          <li class="reveal"><span>07</span><div><h3>Use</h3><p>Alvo no inimigo (até 12 yd) e clique no TELEPORT — ou <code>ctrl+alt+9</code>. O teleport cai atrás e dispara o combo.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="talento" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">TALENTO</span>
+          <h2>Combat 20/51/0.</h2>
+          <p>A build usada no rogue para o external: 20 em Assassination, 51 em Combat, 0 em Subtlety.
+            O combo explora duas habilidades de Combat.</p>
+        </div>
+        <div class="talent-grid">
+          <figure class="talent-shot reveal">
+            <img src="assets/talent-combat.png" alt="Árvore de talentos Rogue 20/51/0 Combat">
+            <figcaption>Rogue 20/51/0 · Combat</figcaption>
+          </figure>
+          <div class="talent-copy reveal">
+            <h3>Por que Combat?</h3>
+            <p><strong>Killing Spree</strong> (51 pontos) é o burst: você avança entre inimigos e ataca 5 vezes.
+              <strong>Blade Flurry</strong> aumenta a velocidade de ataque e bate em um alvo próximo.
+              O external teleporta atrás do alvo e dispara os dois via <code>/cast</code>, um GCD após o outro.</p>
+            <div class="pill-row">
+              <span class="pill">Killing Spree</span>
+              <span class="pill">Blade Flurry</span>
+              <span class="pill">Adrenaline Rush</span>
+              <span class="pill">Combat Potency</span>
+              <span class="pill">Surprise Attacks</span>
+              <span class="pill">Prey on the Weak</span>
+              <span class="pill">Savage Combat</span>
+              <span class="pill">Weapon Expertise</span>
+            </div>
+            <ul class="check">
+              <li>Assassination (20): Malice, Ruthlessness, Relentless Strikes, Lethality.</li>
+              <li>Combat (51): foco em dano de arma, energia e os cooldowns acima.</li>
+              <li>Ajuste a especialização de arma (Sword/Mace/Axe) ao seu gear.</li>
+            </ul>
+            <p class="fine">A distribuição exata está na imagem ao lado. O external não altera talentos;
+              ele só usa as spells que você já tem.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deteccao" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">DETECÇÃO E RISCO</span>
+          <h2>O que o servidor vê — e o que não vê.</h2>
+          <p>Transparência total: não existe “100% indetectável”. O risco é comportamental,
+            não de processo. Leia antes de usar.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card card-good reveal">
+            <h3>O que ele não vê</h3>
+            <ul class="list-good">
+              <li>O processo external (sem injeção, sem hook, sem driver).</li>
+              <li>A leitura/escrita de memória via <code>ntdll</code>.</li>
+              <li>O addon: ele só desenha HUD e sinaliza clique.</li>
+              <li>Nada é enviado para a internet; a licença é local.</li>
+            </ul>
+          </article>
+          <article class="card card-bad reveal">
+            <h3>O que ele vê</h3>
+            <ul class="list-bad">
+              <li><strong>Movimento</strong>: distância/tempo do teleport (speed/teleport flag).</li>
+              <li><strong>Anticheat</strong>: módulos tipo PassiveAnticheat/mod-anticheat logam, kickam ou banem.</li>
+              <li><strong>GM e reports</strong>: alguém vendo você aparecer atrás do alvo.</li>
+              <li><strong>Padrão</strong>: teleportar toda hora no mesmo alvo chama atenção.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="card card-mit reveal">
+          <h3>Mitigações que já estão no código</h3>
+          <div class="grid-4">
+            <div><b>12 yd</b><span>fallback só com alvo perto</span></div>
+            <div><b>S commit</b><span>posição vira pacote de movimento</span></div>
+            <div><b>2.5–4.5s</b><span>intervalo randomizado</span></div>
+            <div><b>Combo KS</b><span>parece a spell, não um blink seco</span></div>
+          </div>
+          <p class="fine">Ainda assim: use em servidor privado onde você tem permissão. Banimento é
+            possível. A responsabilidade é sua — veja a política.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="politica" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">POLÍTICA</span>
+          <h2>Blizzard, servidor privado e uso.</h2>
+          <p>O LUNAR é um projeto de fã para servidores privados 3.3.5a. Não é afiliado,
+            endossado ou patrocinado pela Blizzard Entertainment.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card reveal">
+            <h3>Blizzard / legal</h3>
+            <p><strong>World of Warcraft</strong>, <strong>Wrath of the Lich King</strong> e marcas
+              relacionadas pertencem à Blizzard Entertainment. Este site e o pacote não distribuem
+              arquivos do jogo, apenas a ferramenta external e o addon. Você deve usar o cliente
+              que já possui, seguindo as regras do servidor privado.</p>
+            <p>O projeto não é afiliado à Blizzard. Nada aqui é venda de jogo, conta ou item.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Uso permitido</h3>
+            <ul class="check">
+              <li>Servidores privados 3.3.5a onde você tem autorização.</li>
+              <li>Duels, BGs, arenas e testes no seu próprio servidor.</li>
+              <li>Chave gratuita; sem revenda do pacote.</li>
+              <li>Licença local; nenhum dado enviado para a internet.</li>
+            </ul>
+            <p class="fine">Proibido: servidores onde a ferramenta é banida, uso para assédio,
+              revenda ou redistribuição não autorizada.</p>
+          </article>
+        </div>
+        <details class="policy reveal">
+          <summary>Ler a política completa</summary>
+          <div class="policy-body">
+            <h4>1. Uso autorizado</h4>
+            <p>Destinado a servidores privados de World of Warcraft 3.3.5a (build 12340)
+              onde você tem permissão para testar. Usar em servidor onde a ferramenta é
+              proibida é responsabilidade sua.</p>
+            <h4>2. Chave pessoal</h4>
+            <p>A chave de ativação é pessoal. Compartilhar a pasta <code>ativacao/</code>
+              revoga o acesso. O dono pode remover a chave de <code>chaves.txt</code> a qualquer momento.</p>
+            <h4>3. Risco</h4>
+            <p>O software é fornecido “como está”, sem garantia. O autor não se responsabiliza
+              por banimentos, perda de conta, itens ou dados decorrentes do uso.</p>
+            <h4>4. Sem revenda</h4>
+            <p>É proibido vender, alugar ou redistribuir o pacote sem autorização.</p>
+            <h4>5. Privacidade</h4>
+            <p>Nada é enviado para a internet. A licença é validada localmente, na pasta
+              <code>ativacao/</code>, com um identificador da máquina.</p>
+            <h4>6. Aceite</h4>
+            <p>Ao ativar, você declara que leu e aceita estes termos.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">FAQ</span>
+          <h2>Perguntas rápidas.</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal"><summary>Funciona em qualquer servidor privado 3.3.5a?</summary><p>Feito para build 12340. Usa a cadeia estática do 3.3.5a e, se ela falhar, cai no object manager. Servidores com client custom muito diferente podem precisar de ajuste; avise.</p></details>
+          <details class="reveal"><summary>Preciso do addon?</summary><p>Não. O addon é HUD + botão. O hotkey <code>ctrl+alt+9</code> teleporta sem calibração e sem addon.</p></details>
+          <details class="reveal"><summary>Por que o teleport “não pega”?</summary><p>Alvo a mais de 12 yd, skill em cooldown (2 min), alvo stealth (Killing Spree não acerta), cliente errado (não é o rogue) ou ponte descalibrada. O log do painel diz o motivo.</p></details>
+          <details class="reveal"><summary>O que é o “commit S”?</summary><p>Depois de escrever a posição, o painel segura S por ~90 ms. Isso força o cliente a mandar um pacote de movimento; o servidor aceita a posição como passo, em vez de devolver.</p></details>
+          <details class="reveal"><summary>É vírus?</summary><p>É código Python legível (<code>panel.py</code>, <code>ativacao.py</code>) + um addon Lua. Você pode abrir e inspecionar tudo. Não há executável binário no pacote.</p></details>
+          <details class="reveal"><summary>A chave é realmente grátis?</summary><p>Sim. A chave pública está nesta página. A licença é gravada localmente e vinculada à máquina na ativação.</p></details>
+          <details class="reveal"><summary>O addon teleporta?</summary><p>Não. Ele só desenha o HUD e captura o clique no botão. Quem teleporta é o painel external, via memória.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="brand"><span class="brand-mark">◆</span><span class="brand-text">LUNAR <em>external</em></span></div>
+        <p>Estação gratuita · WoW 3.3.5a · Wrath of the Lich King · private server.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/ronilsondesouza045-beep/lunar-external" target="_blank" rel="noopener">GitHub</a>
+        <a href="downloads/lunar-external.zip" download>Download</a>
+        <a href="#hero">Topo</a>
+      </div>
+    </div>
+    <div class="wrap legal">
+      <p>World of Warcraft e Wrath of the Lich King são marcas da Blizzard Entertainment.
+        Projeto de fã, sem vínculo com a Blizzard. Use apenas em servidores privados onde você tem permissão.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
