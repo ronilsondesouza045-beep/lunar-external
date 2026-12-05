@@ -34,13 +34,13 @@
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-inner">
-        <span class="badge">ESTAÇÃO GRATUITA</span>
+        <span class="badge">ESTAÇÃO GRATUITA · v3.2</span>
         <h1>LUNAR <span>EXTERNAL</span></h1>
         <p class="hero-sub">World of Warcraft 3.3.5a · Wrath of the Lich King · Private Server</p>
         <p class="hero-lead">
           External + addon para <strong>rogue Combat</strong>. Sem injeção, sem hook.
-          Teleport atrás do alvo, combo <strong>Blade Flurry + Killing Spree</strong> automático
-          e HUD limpo. Feito para servidores privados 3.3.5a (build 12340).
+          Teleport atrás do alvo, combo <strong>Killing Spree</strong> automático
+          e HUD mínimo (só TELEPORT). Feito para servidores privados 3.3.5a (build 12340).
         </p>
         <div class="hero-actions">
           <a class="btn btn-gold" href="downloads/lunar-external.zip" download data-download>
@@ -76,8 +76,8 @@
           <article class="card reveal">
             <div class="ico">◇</div>
             <h3>Addon LunarBridge</h3>
-            <p>HUD com stealth, Shadowstep, cooldown de Blade Flurry/Killing Spree e alvo.
-              Botão TELEPORT que só sinaliza o painel; o addon não teleporta.</p>
+            <p>HUD mínimo: título + botão TELEPORT, fixo no canto superior esquerdo.
+              O addon só sinaliza o painel; quem teleporta é o external.</p>
           </article>
           <article class="card reveal">
             <div class="ico">✦</div>
@@ -104,11 +104,11 @@
                 <span class="tag">RELEASE</span>
                 <h3>lunar-external.zip</h3>
               </div>
-              <span class="dl-size">198 KB</span>
+              <span class="dl-size">193 KB</span>
             </div>
             <ul class="check">
               <li>Painel external + HUD (<code>panel.py</code>)</li>
-              <li>Addon <code>LunarBridge</code> (HUD + TELEPORT)</li>
+              <li>Addon <code>LunarBridge</code> (só TELEPORT no canto)</li>
               <li>Pasta <code>ativacao</code> + política</li>
               <li>Instalador do addon + README</li>
             </ul>
@@ -117,7 +117,7 @@
             </a>
             <p class="fine">Requisitos: Windows, Python 3.13, <code>pip install pymem pillow</code>,
               WoW 3.3.5a aberto e um rogue. SHA256:
-              <code class="sha">DE8E067976680D98B7A9DD9400A7757D681E397FF9F778501497FA0174C2606F</code></p>
+              <code class="sha">98897B858095F7547DC93F48366DB9633B1C7D34EF89D9511CC15A0DAF17B878</code></p>
           </article>
 
           <article class="card card-key reveal">
@@ -151,10 +151,11 @@
           <li class="reveal"><span>02</span><div><h3>Instale o Python</h3><p>Python 3.13 com “Add to PATH”. Depois, no terminal: <code>pip install pymem pillow</code>.</p></div></li>
           <li class="reveal"><span>03</span><div><h3>Instale o addon</h3><p>Rode <code>instalar_addon.bat</code> ou arraste a pasta do WoW sobre ele. Alternativa: copie <code>addon/LunarBridge</code> para <code>Interface\AddOns\</code>.</p></div></li>
           <li class="reveal"><span>04</span><div><h3>Ative o painel</h3><p>Abra <code>iniciar_painel.bat</code>. Digite usuário + a chave pública, marque o aceite da política e clique <strong>ATIVAR</strong>.</p></div></li>
-          <li class="reveal"><span>05</span><div><h3>No jogo</h3><p>Digite <code>/reload</code>. O frame do addon aparece no centro. <code>/lunar</code> mostra/esconde.</p></div></li>
+          <li class="reveal"><span>05</span><div><h3>No jogo</h3><p>Digite <code>/reload</code>. O frame do addon aparece <strong>no canto superior esquerdo</strong> (só TELEPORT). <code>/lunar</code> mostra/esconde.</p></div></li>
           <li class="reveal"><span>06</span><div><h3>Calibre uma vez</h3><p>No painel: <code>ctrl+alt+8</code> e clique uma vez no botão <strong>TELEPORT</strong> do addon. O frame é fixo; não precisa repetir.</p></div></li>
-          <li class="reveal"><span>07</span><div><h3>Use</h3><p>Alvo no inimigo (até 12 yd) e clique no TELEPORT — ou <code>ctrl+alt+9</code>. O teleport cai atrás e dispara o combo.</p></div></li>
+          <li class="reveal"><span>07</span><div><h3>Use</h3><p>Alvo no inimigo (até 12 yd) e clique no TELEPORT — ou <code>ctrl+alt+9</code>. O teleport cai atrás e dispara o <strong>Killing Spree</strong>.</p></div></li>
         </ol>
+        <p class="fine">Os macros de Blade Flurry/Killing Spree na barra não são necessários: o combo casta <code>/cast Killing Spree</code> por nome. Pode remover o macro de Blade Flurry; o de Killing Spree é opcional.</p>
       </div>
     </section>
 
@@ -164,7 +165,7 @@
           <span class="kicker">TALENTO</span>
           <h2>Combat 20/51/0.</h2>
           <p>A build usada no rogue para o external: 20 em Assassination, 51 em Combat, 0 em Subtlety.
-            O combo explora duas habilidades de Combat.</p>
+            O combo automático usa o Killing Spree; o Blade Flurry continua útil manualmente.</p>
         </div>
         <div class="talent-grid">
           <figure class="talent-shot reveal">
@@ -174,8 +175,9 @@
           <div class="talent-copy reveal">
             <h3>Por que Combat?</h3>
             <p><strong>Killing Spree</strong> (51 pontos) é o burst: você avança entre inimigos e ataca 5 vezes.
-              <strong>Blade Flurry</strong> aumenta a velocidade de ataque e bate em um alvo próximo.
-              O external teleporta atrás do alvo e dispara os dois via <code>/cast</code>, um GCD após o outro.</p>
+              O external teleporta atrás do alvo e dispara o <strong>Killing Spree</strong> via <code>/cast</code>.
+              O <strong>Blade Flurry</strong> continua sendo um talento de Combat útil, mas agora é
+              opcional/manual — não faz parte do combo automático.</p>
             <div class="pill-row">
               <span class="pill">Killing Spree</span>
               <span class="pill">Blade Flurry</span>
@@ -302,12 +304,40 @@
         </div>
         <div class="faq">
           <details class="reveal"><summary>Funciona em qualquer servidor privado 3.3.5a?</summary><p>Feito para build 12340. Usa a cadeia estática do 3.3.5a e, se ela falhar, cai no object manager. Servidores com client custom muito diferente podem precisar de ajuste; avise.</p></details>
-          <details class="reveal"><summary>Preciso do addon?</summary><p>Não. O addon é HUD + botão. O hotkey <code>ctrl+alt+9</code> teleporta sem calibração e sem addon.</p></details>
+          <details class="reveal"><summary>Preciso do addon?</summary><p>Não. O addon é só o botão TELEPORT. O hotkey <code>ctrl+alt+9</code> teleporta sem calibração e sem addon.</p></details>
+          <details class="reveal"><summary>O combo usa Blade Flurry?</summary><p>Não. O combo automático agora é só <strong>Killing Spree</strong>. O Blade Flurry pode ser usado manualmente, mas o external não o casta mais.</p></details>
           <details class="reveal"><summary>Por que o teleport “não pega”?</summary><p>Alvo a mais de 12 yd, skill em cooldown (2 min), alvo stealth (Killing Spree não acerta), cliente errado (não é o rogue) ou ponte descalibrada. O log do painel diz o motivo.</p></details>
           <details class="reveal"><summary>O que é o “commit S”?</summary><p>Depois de escrever a posição, o painel segura S por ~90 ms. Isso força o cliente a mandar um pacote de movimento; o servidor aceita a posição como passo, em vez de devolver.</p></details>
           <details class="reveal"><summary>É vírus?</summary><p>É código Python legível (<code>panel.py</code>, <code>ativacao.py</code>) + um addon Lua. Você pode abrir e inspecionar tudo. Não há executável binário no pacote.</p></details>
           <details class="reveal"><summary>A chave é realmente grátis?</summary><p>Sim. A chave pública está nesta página. A licença é gravada localmente e vinculada à máquina na ativação.</p></details>
-          <details class="reveal"><summary>O addon teleporta?</summary><p>Não. Ele só desenha o HUD e captura o clique no botão. Quem teleporta é o painel external, via memória.</p></details>
+          <details class="reveal"><summary>O addon teleporta?</summary><p>Não. Ele só desenha o botão e captura o clique. Quem teleporta é o painel external, via memória.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="changelog" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">ATUALIZAÇÃO</span>
+          <h2>v3.2</h2>
+          <p>O que mudou nesta versão.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <h3>Addon mínimo</h3>
+            <p>O LunarBridge virou só o botão TELEPORT, fixo no canto superior esquerdo.
+              Sem HUD de cooldowns e sem arrastar.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Combo Killing Spree</h3>
+            <p>O combo automático agora é só <strong>Killing Spree</strong>. O Blade Flurry saiu
+              do combo; pode ser usado manualmente.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Fullscreen</h3>
+            <p>Funciona em tela cheia. A ponte é relativa à janela do jogo; calibre uma vez
+              no modo que você joga.</p>
+          </article>
         </div>
       </div>
     </section>
