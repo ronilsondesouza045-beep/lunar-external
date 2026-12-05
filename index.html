@@ -156,6 +156,8 @@
           <li class="reveal"><span>07</span><div><h3>Use</h3><p>Alvo no inimigo (até 12 yd) e clique no TELEPORT — ou <code>ctrl+alt+9</code>. O teleport cai atrás e dispara o <strong>Killing Spree</strong>.</p></div></li>
         </ol>
         <p class="fine">Os macros de Blade Flurry/Killing Spree na barra não são necessários: o combo casta <code>/cast Killing Spree</code> por nome. Pode remover o macro de Blade Flurry; o de Killing Spree é opcional.</p>
+        <p class="fine">Setup recomendado: <strong>1920×1080</strong>, Windowed Mode + Maximized (ou fullscreen).
+          As duas imagens no canto da página mostram exatamente essa configuração.</p>
       </div>
     </section>
 
@@ -335,8 +337,8 @@
           </article>
           <article class="card reveal">
             <h3>Fullscreen</h3>
-            <p>Funciona em tela cheia. A ponte é relativa à janela do jogo; calibre uma vez
-              no modo que você joga.</p>
+            <p>Funciona em tela cheia. A ponte é relativa à janela do jogo; calibre uma vez no modo
+              que você joga. As imagens no canto mostram o setup 1920×1080 (Windowed + Maximized).</p>
           </article>
         </div>
       </div>
@@ -360,6 +362,35 @@
         Projeto de fã, sem vínculo com a Blizzard. Use apenas em servidores privados onde você tem permissão.</p>
     </div>
   </footer>
+
+  <div class="setup-dock" id="setupDock" aria-label="Como configurar o jogo em 1920x1080">
+    <div class="setup-card">
+      <div class="setup-head">
+        <span>SETUP · 1920×1080</span>
+        <button class="setup-hide" id="setupHide" type="button" aria-label="esconder">×</button>
+      </div>
+      <div class="setup-viewport">
+        <div class="setup-track" id="setupTrack">
+          <button class="setup-slide" type="button" data-img="assets/setup-1920-1.jpg">
+            <img src="assets/setup-1920-1.jpg" alt="Vídeo: resolução 1920x1080, Windowed Mode e Maximized">
+          </button>
+          <button class="setup-slide" type="button" data-img="assets/setup-1920-2.jpg">
+            <img src="assets/setup-1920-2.jpg" alt="Vídeo: resolução 1920x1080, Windowed Mode e Maximized">
+          </button>
+        </div>
+      </div>
+      <div class="setup-dots" id="setupDots">
+        <button class="on" type="button" aria-label="imagem 1"></button>
+        <button type="button" aria-label="imagem 2"></button>
+      </div>
+      <p class="setup-cap">Windowed Mode + Maximized · 1920×1080 · 100Hz</p>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="fechar">×</button>
+    <img id="lightboxImg" src="" alt="Configuração de vídeo 1920x1080">
+  </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>

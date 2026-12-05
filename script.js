@@ -63,4 +63,67 @@
   } else {
     document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
   }
+
+  // setup carousel + lightbox
+  const setupDock = document.getElementById('setupDock');
+  const setupTrack = document.getElementById('setupTrack');
+  const setupDots = document.getElementById('setupDots');
+  const setupSlides = setupTrack ? Array.from(setupTrack.children) : [];
+  let setupIndex = 0;
+  let setupTimer = null;
+
+  function setupGo(i) {
+    if (!setupTrack || !setupSlides.length) return;
+    setupIndex = (i + setupSlides.length) % setupSlides.length;
+    setupTrack.style.transform = 'translateX(-' + (setupIndex * 100) + '%)';
+    if (setupDots) {
+      Array.from(setupDots.children).forEach((d, k) => d.classList.toggle('on', k === setupIndex));
+    }
+  }
+  function setupStart() {
+    if (!setupTrack) return;
+    clearInterval(setupTimer);
+    setupTimer = setInterval(() => setupGo(setupIndex + 1), 5000);
+  }
+
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  function openLightbox(src) {
+    if (!lightbox || !lightboxImg) return;
+    lightboxImg.src = src;
+    lightbox.classList.add('on');
+    lightbox.setAttribute('aria-hidden', 'false');
+  }
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('on');
+    lightbox.setAttribute('aria-hidden', 'true');
+    if (lightboxImg) lightboxImg.src = '';
+  }
+
+  if (setupTrack) {
+    setupStart();
+    setupSlides.forEach((s) => {
+      s.addEventListener('click', () => openLightbox(s.getAttribute('data-img')));
+    });
+    if (setupDots) {
+      Array.from(setupDots.children).forEach((d, k) => {
+        d.addEventListener('click', () => { setupGo(k); setupStart(); });
+      });
+    }
+    if (setupDock) {
+      setupDock.addEventListener('mouseenter', () => clearInterval(setupTimer));
+      setupDock.addEventListener('mouseleave', setupStart);
+    }
+  }
+  const setupHide = document.getElementById('setupHide');
+  if (setupHide && setupDock) {
+    setupHide.addEventListener('click', () => setupDock.classList.add('hidden'));
+  }
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    const closeBtn = document.getElementById('lightboxClose');
+    if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+  }
 })();
