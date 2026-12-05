@@ -14,11 +14,12 @@
     toastTimer = setTimeout(() => toastEl.classList.remove('on'), 2600);
   }
 
-  const copyBtn = document.getElementById('copyKey');
-  const keyEl = document.getElementById('key');
-  if (copyBtn && keyEl) {
-    copyBtn.addEventListener('click', async () => {
-      const text = keyEl.textContent.trim();
+  function wireCopy(btnId, keyId) {
+    const btn = document.getElementById(btnId);
+    const key = document.getElementById(keyId);
+    if (!btn || !key) return;
+    btn.addEventListener('click', async () => {
+      const text = key.textContent.trim();
       let ok = true;
       try {
         await navigator.clipboard.writeText(text);
@@ -35,14 +36,16 @@
         } catch (e2) { ok = false; }
       }
       if (ok) {
-        copyBtn.textContent = 'copiado!';
+        btn.textContent = 'copiado!';
         toast('Chave copiada: ' + text);
-        setTimeout(() => { copyBtn.textContent = 'copiar'; }, 1600);
+        setTimeout(() => { btn.textContent = 'copiar'; }, 1600);
       } else {
         toast('Não deu para copiar — selecione a chave manualmente.');
       }
     });
   }
+  wireCopy('copyKey', 'key');
+  wireCopy('copyAfkKey', 'afkKey');
 
   document.querySelectorAll('[data-download]').forEach((a) => {
     a.addEventListener('click', () => {

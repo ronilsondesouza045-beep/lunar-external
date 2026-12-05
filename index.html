@@ -22,6 +22,7 @@
         <a href="#baixar">Baixar</a>
         <a href="#como-usar">Como usar</a>
         <a href="#talento">Talento</a>
+        <a href="#anti-afk">Anti-AFK</a>
         <a href="#deteccao">Detecção</a>
         <a href="#politica">Política</a>
       </nav>
@@ -34,13 +35,13 @@
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-inner">
-        <span class="badge">ESTAÇÃO GRATUITA · v3.2</span>
+        <span class="badge">ESTAÇÃO GRATUITA · v3.3</span>
         <h1>LUNAR <span>EXTERNAL</span></h1>
         <p class="hero-sub">World of Warcraft 3.3.5a · Wrath of the Lich King · Private Server</p>
         <p class="hero-lead">
           External + addon para <strong>rogue Combat</strong>. Sem injeção, sem hook.
           Teleport atrás do alvo, combo <strong>Killing Spree</strong> automático
-          e HUD mínimo (só TELEPORT). Feito para servidores privados 3.3.5a (build 12340).
+          e HUD mínimo (só TELEPORT). Anti-AFK C/P separado. Feito para servidores privados 3.3.5a (build 12340).
         </p>
         <div class="hero-actions">
           <a class="btn btn-gold" href="downloads/lunar-external.zip" download data-download>
@@ -202,6 +203,51 @@
       </div>
     </section>
 
+    <section id="anti-afk" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">NOVO · EXTERNAL SEPARADO</span>
+          <h2>LUNAR ANTI-AFK.</h2>
+          <p>Um external separado, com painel próprio, pra você não cair por inatividade.
+            Sem pulo: ele abre e fecha o painel de personagem (C) ou spellbook (P) a cada 20–50s.</p>
+        </div>
+        <div class="afk-grid">
+          <div class="afk-copy reveal">
+            <div class="afk-tags">
+              <span class="pill">C / P a cada 20–50s</span>
+              <span class="pill">micro-move em BG</span>
+              <span class="pill">sem injeção</span>
+            </div>
+            <ul class="check">
+              <li><strong>Anti-AFK real:</strong> dois toques em C/P abrem e fecham o painel, resetando o idle sem mover o boneco.</li>
+              <li><strong>Micro-move em BG:</strong> W/S de 45 ms (opcional) gera pacote de movimento e volta ao lugar.</li>
+              <li><strong>48h+:</strong> roda em loop enquanto o jogo e o PC estiverem abertos. Log em <code>AntiAFKLog.txt</code>.</li>
+              <li><strong>Painel próprio:</strong> fundo do Lich King, INICIAR/PARAR, ciclos, próxima ação e log.</li>
+              <li><strong>Chave própria:</strong> ativação separada da do rogue.</li>
+            </ul>
+            <div class="key-box afk-key">
+              <code id="afkKey">AFK-W8CP-SSGD-8SKG</code>
+              <button class="copy" id="copyAfkKey" type="button">copiar</button>
+            </div>
+            <div class="afk-actions">
+              <a class="btn btn-gold" href="downloads/lunar-antiafk.zip" download data-download>⬇ Baixar Anti-AFK</a>
+              <a class="btn btn-ghost" href="#baixar">Pacote rogue</a>
+            </div>
+            <p class="fine">Requisitos: Python 3.13, <code>pip install pymem pillow</code>, WoW 3.3.5a.
+              Rode <code>iniciar_afk_panel.bat</code> e ative com a chave acima. SHA256 do ZIP:
+              <code class="sha">5FF5B71F352846CE4C02BD8A34381987B5451F7CF3FEC850917FD7DCEFD03525</code></p>
+            <p class="fine">Não é 100% indetectável: um GM pode ver o painel C/P abrir/fechar ou o micro-passo.
+              Use em servidor privado onde você tem permissão. Não reconecta se a rede/servidor cair —
+              só evita o kick por inatividade.</p>
+          </div>
+          <figure class="afk-shot reveal">
+            <img src="assets/antiafk-lichking.png" alt="LUNAR Anti-AFK - arte do Lich King">
+            <figcaption>LUNAR ANTI-AFK · LICH KING</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section id="deteccao" class="section">
       <div class="wrap">
         <div class="section-head reveal">
@@ -227,6 +273,7 @@
               <li><strong>Anticheat</strong>: módulos tipo PassiveAnticheat/mod-anticheat logam, kickam ou banem.</li>
               <li><strong>GM e reports</strong>: alguém vendo você aparecer atrás do alvo.</li>
               <li><strong>Padrão</strong>: teleportar toda hora no mesmo alvo chama atenção.</li>
+              <li><strong>Anti-AFK</strong>: input de UI a cada 20–50s; um GM pode ver o C/P abrir/fechar ou o micro-passo.</li>
             </ul>
           </article>
         </div>
@@ -321,10 +368,15 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">ATUALIZAÇÃO</span>
-          <h2>v3.2</h2>
+          <h2>v3.3</h2>
           <p>O que mudou nesta versão.</p>
         </div>
-        <div class="grid-3">
+        <div class="grid-2">
+          <article class="card reveal">
+            <h3>Anti-AFK C/P</h3>
+            <p>External separado com painel próprio: C/P a cada 20–50s, micro-move W/S de 45 ms
+              em BG, sem pulo. Chave própria.</p>
+          </article>
           <article class="card reveal">
             <h3>Addon mínimo</h3>
             <p>O LunarBridge virou só o botão TELEPORT, fixo no canto superior esquerdo.
