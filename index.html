@@ -114,7 +114,7 @@
               <li>App <code>LUNAR-Rogue.exe</code> (sem Python)</li>
               <li>Aba só <strong>LUNAR</strong> (<code>LUNAR-Tabs.exe --rogue</code>)</li>
               <li>Addon <code>LunarBridge</code> + instalador</li>
-              <li>Botão <strong>PULAR EM CIMA</strong> (stack até 40 yd)</li>
+              <li>Botões <strong>PULAR EM CIMA</strong> (40 yd) + <strong>TP CLICK</strong></li>
               <li>Pasta <code>ativacao</code> + política</li>
             </ul>
             <div class="key-box">
@@ -125,7 +125,7 @@
               ⬇ Baixar Lunar (Rogue)
             </a>
             <p class="fine">Windows 10/11 (<strong>sem Python</strong>), WoW 3.3.5a, rogue. SHA256:
-              <code class="sha">0073B96D9ED98FF24E091FECF5DE3F27BE29C1BC2E47A921436CB580AEDFA75F</code></p>
+              <code class="sha">137428374F57BFEFFB43F48573E010FE71EDC7A85FE670A8BFCE1F0C62D138E5</code></p>
           </article>
 
           <article class="card card-download card-afk reveal">
@@ -194,8 +194,8 @@
           <li class="reveal"><span>03</span><div><h3>Instale o addon</h3><p>Rode <code>instalar_addon.bat</code> ou arraste a pasta do WoW sobre ele. Alternativa: copie <code>addon/LunarBridge</code> para <code>Interface\AddOns\</code>.</p></div></li>
           <li class="reveal"><span>04</span><div><h3>Ative o painel</h3><p>Abra <code>LUNAR-Rogue.exe</code>. Digite usuário + a chave pública, marque o aceite da política e clique <strong>ATIVAR</strong>.</p></div></li>
           <li class="reveal"><span>05</span><div><h3>No jogo</h3><p>Digite <code>/reload</code>. O frame do addon aparece <strong>no canto superior esquerdo</strong> (PULAR EM CIMA). <code>/lunar</code> mostra/esconde.</p></div></li>
-          <li class="reveal"><span>06</span><div><h3>Calibre uma vez</h3><p>No painel: <code>ctrl+alt+8</code> e clique uma vez no botão <strong>PULAR EM CIMA</strong> do addon. O frame é fixo; não precisa repetir.</p></div></li>
-          <li class="reveal"><span>07</span><div><h3>Use</h3><p>Alvo no inimigo (até 40 yd) e clique em <strong>PULAR EM CIMA</strong> — ou <code>ctrl+alt+6</code>. Você sobe em cima do alvo. O <code>ctrl+alt+9</code> continua o teleport atrás (25 yd) + <strong>Killing Spree</strong>.</p></div></li>
+          <li class="reveal"><span>06</span><div><h3>Sem calibrar</h3><p>Os botões <strong>PULAR EM CIMA</strong> e <strong>TP CLICK</strong> ficam no painel. O addon XML já vem no offset padrão; <code>ctrl+alt+8</code> é só se você mover o frame.</p></div></li>
+          <li class="reveal"><span>07</span><div><h3>Use</h3><p>Alvo no inimigo (até 40 yd) e clique em <strong>PULAR EM CIMA</strong> — ou <code>ctrl+alt+6</code>. Você sobe em cima do alvo. O <strong>TP CLICK</strong> liga o teleport no clique do meio (~20 yd) pra fugir em BG. O <code>ctrl+alt+9</code> continua o teleport atrás (25 yd) + <strong>Killing Spree</strong>.</p></div></li>
         </ol>
         <p class="fine">Os macros de Blade Flurry/Killing Spree na barra não são necessários: o combo casta <code>/cast Killing Spree</code> por nome. Pode remover o macro de Blade Flurry; o de Killing Spree é opcional.</p>
         <p class="fine">Setup recomendado: <strong>1920×1080</strong>, Windowed Mode + Maximized (ou fullscreen).
@@ -446,7 +446,7 @@
         </div>
         <div class="faq">
           <details class="reveal"><summary>Funciona em qualquer servidor privado 3.3.5a?</summary><p>Feito para build 12340. Usa a cadeia estática do 3.3.5a e, se ela falhar, cai no object manager. Servidores com client custom muito diferente podem precisar de ajuste; avise.</p></details>
-          <details class="reveal"><summary>Preciso do addon?</summary><p>Não. O addon é só o botão <strong>PULAR EM CIMA</strong>. O hotkey <code>ctrl+alt+6</code> empilha no alvo; <code>ctrl+alt+9</code> teleporta atrás. Nenhum dos dois precisa de addon.</p></details>
+          <details class="reveal"><summary>Preciso do addon?</summary><p>Não. Os botões <strong>PULAR EM CIMA</strong> e <strong>TP CLICK</strong> ficam no painel. O addon XML é só HUD. <code>ctrl+alt+6</code> empilha; <code>ctrl+alt+9</code> teleporta atrás.</p></details>
           <details class="reveal"><summary>O combo usa Blade Flurry?</summary><p>Não. O combo automático agora é só <strong>Killing Spree</strong>. O Blade Flurry pode ser usado manualmente, mas o external não o casta mais.</p></details>
           <details class="reveal"><summary>Por que o teleport “não pega”?</summary><p>Alvo a mais de 40 yd no stack (ou 25 yd no teleport atrás), skill em cooldown (2 min), alvo stealth (Killing Spree não acerta), cliente errado (não é o rogue) ou ponte descalibrada. O log do painel diz o motivo.</p></details>
           <details class="reveal"><summary>O que é o “commit S”?</summary><p>Depois de escrever a posição, o painel segura S por ~90 ms. Isso força o cliente a mandar um pacote de movimento; o servidor aceita a posição como passo, em vez de devolver.</p></details>
@@ -473,7 +473,7 @@
               <li>Pacote separado <code>lunar-climb.zip</code>; nada de pacote conjunto.</li>
               <li>Ativação do Climb corrigida: a janela agora abre com o fundo personalizado.</li>
               <li>Botão SUBIR compacto (pill) e log curto no painel.</li>
-              <li>Rogue: botão <strong>PULAR EM CIMA</strong> (stack até 40 yd) + addon atualizado.</li>
+              <li>Rogue: botões <strong>PULAR EM CIMA</strong> (40 yd) e <strong>TP CLICK</strong> no painel, sem calibrar; addon XML.</li>
               <li>Climb não grava log no servidor; risco só se reportarem ou um GM ver.</li>
               <li>Mantidos os pacotes Rogue (com addon) e Anti-AFK da v3.4.</li>
             </ul>
