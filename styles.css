@@ -232,3 +232,5 @@ strong{color:var(--text);font-weight:600}
   .scroll-cue{animation:none}
   html{scroll-behavior:auto}
 }
+
+.card-wide{grid-column:1 / -1;max-width:720px;justify-self:center;width:100%}

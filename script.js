@@ -47,6 +47,8 @@
   wireCopy('copyKey', 'key');
   wireCopy('copyAfkKey', 'afkKey');
   wireCopy('copyAfkKey2', 'afkKey2');
+  wireCopy('copyClimbKey', 'climbKey');
+  wireCopy('copyClimbKey2', 'climbKey2');
 
   document.querySelectorAll('[data-download]').forEach((a) => {
     a.addEventListener('click', () => {

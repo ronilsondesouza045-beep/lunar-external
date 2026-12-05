@@ -23,6 +23,7 @@
         <a href="#como-usar">Como usar</a>
         <a href="#talento">Talento</a>
         <a href="#anti-afk">Anti-AFK</a>
+        <a href="#climb">Climb</a>
         <a href="#deteccao">Detecção</a>
         <a href="#politica">Política</a>
       </nav>
@@ -35,7 +36,7 @@
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-inner">
-        <span class="badge">ESTAÇÃO GRATUITA · v3.4</span>
+        <span class="badge">ESTAÇÃO GRATUITA · v3.5</span>
         <h1>LUNAR <span>EXTERNAL</span></h1>
         <p class="hero-sub">World of Warcraft 3.3.5a · Wrath of the Lich King · Private Server</p>
         <p class="hero-lead">
@@ -94,10 +95,10 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">DOWNLOADS SEPARADOS</span>
-          <h2>Dois apps. Cada um no seu pacote.</h2>
-          <p>Baixe só o que quiser: <strong>Lunar</strong> (teleporte/rogue + addon) ou
-            <strong>Anti-AFK</strong>. Cada pacote tem o seu app, a sua aba e a sua chave.
-            Nada de pacote conjunto.</p>
+          <h2>Três apps. Cada um no seu pacote.</h2>
+          <p>Baixe só o que quiser: <strong>Lunar</strong> (teleporte/rogue + addon),
+            <strong>Anti-AFK</strong> ou <strong>Climb</strong> (subir encostas).
+            Cada pacote tem o seu app, o seu painel e a sua chave. Nada de pacote conjunto.</p>
         </div>
         <div class="grid-2">
           <article class="card card-download reveal">
@@ -148,6 +149,31 @@
             </a>
             <p class="fine">Windows 10/11 (<strong>sem Python</strong>), WoW 3.3.5a. SHA256:
               <code class="sha">E19A230D8C61CC0F85A2BFD17B78172F0CAD6978FF0B60CF4AFD692BF54F45AD</code></p>
+          </article>
+
+          <article class="card card-download card-wide reveal">
+            <div class="dl-head">
+              <div>
+                <span class="tag">RELEASE · CLIMB</span>
+                <h3>lunar-climb.zip</h3>
+              </div>
+              <span class="dl-size">33 MB</span>
+            </div>
+            <ul class="check">
+              <li>App <code>LUNAR-Climb.exe</code> (sem Python)</li>
+              <li>Fundo personalizado + painel compacto</li>
+              <li>Botão <strong>SUBIR ON/OFF</strong> + restaurar</li>
+              <li>Pasta <code>ativacao_climb</code> + política</li>
+            </ul>
+            <div class="key-box climb-key">
+              <code id="climbKey">CLIMB-7K2M-9WQD-4XFJ</code>
+              <button class="copy" id="copyClimbKey" type="button" aria-label="copiar chave">copiar</button>
+            </div>
+            <a class="btn btn-gold btn-block" href="downloads/lunar-climb.zip" download data-download>
+              ⬇ Baixar Climb
+            </a>
+            <p class="fine">Windows 10/11 (<strong>sem Python</strong>), WoW 3.3.5a. SHA256:
+              <code class="sha">F151052354EC81419DAFCBC94AEEB155EA978D79937A6414B84DCAF7097AA0C0</code></p>
           </article>
         </div>
       </div>
@@ -258,6 +284,55 @@
           <figure class="afk-shot reveal">
             <img src="assets/antiafk-lichking.png" alt="LUNAR Anti-AFK - arte do Lich King">
             <figcaption>LUNAR ANTI-AFK · LICH KING</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="climb" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">NOVO · EXTERNAL · CLIMB</span>
+          <h2>CLIMB — viaje pelo mundo.</h2>
+          <p>Suba encostas, morros e telhados que o cliente normalmente bloqueia.
+            Um clique em <strong>SUBIR</strong> e você anda por onde quiser.</p>
+        </div>
+        <div class="afk-grid">
+          <div class="afk-copy reveal">
+            <div class="afk-tags">
+              <span class="pill">patch de 4 bytes</span>
+              <span class="pill">sem injeção</span>
+              <span class="pill">sem log no servidor</span>
+            </div>
+            <ul class="check">
+              <li><strong>Como funciona:</strong> o cliente compara a inclinação da encosta
+                com cos(50°). O Climb troca esse valor por cos(90°) — qualquer encosta passa.</li>
+              <li><strong>Um botão:</strong> <strong>SUBIR</strong> liga (ON),
+                <strong>RESTAURAR</strong> volta ao normal. Fechar o painel também restaura.</li>
+              <li><strong>Sem ban automático:</strong> não gera log no servidor. O risco é
+                social — alguém te reportar subindo num lugar impossível ou um GM ver.</li>
+              <li><strong>Discreto:</strong> suba longe de gente e de GM. Fora isso, você sobe
+                onde quiser.</li>
+              <li><strong>Chave própria:</strong> ativação separada, painel com fundo
+                personalizado e log curto.</li>
+            </ul>
+            <div class="key-box">
+              <code id="climbKey2">CLIMB-7K2M-9WQD-4XFJ</code>
+              <button class="copy" id="copyClimbKey2" type="button">copiar</button>
+            </div>
+            <div class="afk-actions">
+              <a class="btn btn-gold" href="downloads/lunar-climb.zip" download data-download>⬇ Baixar Climb</a>
+              <a class="btn btn-ghost" href="#baixar">Todos os apps</a>
+            </div>
+            <p class="fine">Windows 10/11 (<strong>sem Python</strong>), WoW 3.3.5a.
+              Rode <code>LUNAR-Climb.exe</code> e ative com a chave acima. SHA256 do ZIP:
+              <code class="sha">F151052354EC81419DAFCBC94AEEB155EA978D79937A6414B84DCAF7097AA0C0</code></p>
+            <p class="fine">Cuidado: report de jogador ou GM vendo é o único risco.
+              Não use em local cheio. O app não grava log no servidor.</p>
+          </div>
+          <figure class="afk-shot reveal">
+            <img src="assets/climb-bg.png" alt="LUNAR Climb - fundo personalizado">
+            <figcaption>LUNAR CLIMB · VIAJE PELO MUNDO</figcaption>
           </figure>
         </div>
       </div>
@@ -383,19 +458,19 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">ATUALIZAÇÃO</span>
-          <h2>v3.4</h2>
+          <h2>v3.5</h2>
           <p>O que mudou nesta versão.</p>
         </div>
         <div class="grid-2">
           <article class="card reveal">
-            <h3>v3.4 · o que corrigiu</h3>
+            <h3>v3.5 · novidades</h3>
             <ul class="check">
-              <li>Dois pacotes separados: Lunar (Rogue) e Anti-AFK; cada um com a sua aba.</li>
-              <li>Apps .exe standalone (sem Python), imagens embutidas e chave do lado.</li>
-              <li>Corrigido o mutex que impedia o .exe de abrir.</li>
-              <li>App fecha quando o jogo fecha; fica aberto enquanto o jogo está aberto.</li>
-              <li>CLIENTE mostra a classe (rogue/priest/etc.).</li>
-              <li>Anti-AFK C/P 20–50s + micro W/S 45 ms, sem pulo.</li>
+              <li><strong>Novo app CLIMB:</strong> suba qualquer encosta com um botão,
+                fundo personalizado e chave própria.</li>
+              <li>Pacote separado <code>lunar-climb.zip</code>; nada de pacote conjunto.</li>
+              <li>Painel do Climb compacto: status, patch, botão SUBIR e log curto.</li>
+              <li>Climb não grava log no servidor; risco só se reportarem ou um GM ver.</li>
+              <li>Mantidos os pacotes Rogue (com addon) e Anti-AFK da v3.4.</li>
             </ul>
           </article>
           <article class="card reveal">
