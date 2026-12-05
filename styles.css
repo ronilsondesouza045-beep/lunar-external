@@ -234,3 +234,9 @@ strong{color:var(--text);font-weight:600}
 }
 
 .card-wide{grid-column:1 / -1;max-width:720px;justify-self:center;width:100%}
+
+/* fundo de cada app nos cards de download (v3.5, sem subir versao) */
+.card-rogue,.card-afk,.card-climb{background-size:cover;background-position:center;background-repeat:no-repeat}
+.card-rogue{background-image:linear-gradient(180deg,rgba(5,8,12,.72),rgba(5,8,12,.94)),url("assets/rogue-bg.jpg")}
+.card-afk{background-image:linear-gradient(180deg,rgba(5,8,12,.72),rgba(5,8,12,.94)),url("assets/antiafk-lichking.png")}
+.card-climb{background-image:linear-gradient(180deg,rgba(5,8,12,.74),rgba(5,8,12,.95)),url("assets/climb-bg.png")}
