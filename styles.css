@@ -240,3 +240,5 @@ strong{color:var(--text);font-weight:600}
 .card-rogue{background-image:linear-gradient(180deg,rgba(5,8,12,.72),rgba(5,8,12,.94)),url("assets/rogue-bg.jpg")}
 .card-afk{background-image:linear-gradient(180deg,rgba(5,8,12,.72),rgba(5,8,12,.94)),url("assets/antiafk-lichking.png")}
 .card-climb{background-image:linear-gradient(180deg,rgba(5,8,12,.74),rgba(5,8,12,.95)),url("assets/climb-bg.png")}
+
+section[id]{scroll-margin-top:86px}
