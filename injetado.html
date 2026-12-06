@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUNAR INJETADO · ESP WoW 3.3.5a</title>
+  <meta name="description" content="LUNAR Injetado: launcher com chave, política e realmlist + DLL injetada (ESP) para WoW 3.3.5a. Boxes, nomes, distância, linhas, alvo baixo, fantasma e climb.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .hero-inj .hero-bg{background-image:url("assets/injetado-bg.jpg");background-position:center 22%;}
+    .compare{width:100%;border-collapse:collapse;margin-top:8px}
+    .compare th,.compare td{border:1px solid var(--line);padding:12px 14px;text-align:left;font-size:14px;vertical-align:top}
+    .compare th{font-family:Cinzel,serif;color:var(--gold2);background:rgba(216,181,106,.06)}
+    .compare td b{color:#fff}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .feature{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:rgba(13,20,29,.6)}
+    .feature h3{font-size:15px;margin-bottom:6px;color:var(--gold2)}
+    .feature p{margin:0;font-size:13px;color:#c2cdd8}
+    .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0b1118}
+    .shot img{display:block;width:100%;height:auto}
+    .shot figcaption{font-size:12px;color:var(--dim);padding:10px 12px;letter-spacing:.04em}
+    .keys-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:900px){.feature-grid,.shots,.keys-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">◆</span>
+        <span class="brand-text">LUNAR <em>external</em></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">External</a>
+        <a href="injetado.html" style="color:var(--gold2)">Injetado</a>
+        <a href="#baixar">Baixar</a>
+        <a href="#como-usar">Como usar</a>
+        <a href="#funcoes">Funções</a>
+        <a href="#externo-vs-injetado">Diferença</a>
+        <a href="#risco">Risco</a>
+      </nav>
+      <a class="btn btn-small btn-gold" href="downloads/lunar-esp-injetado.zip" download>Baixar ESP</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-inj" id="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <span class="badge">NOVO · v4.0 · INJETADO</span>
+        <h1>LUNAR <span>INJETADO</span></h1>
+        <p class="hero-sub">World of Warcraft 3.3.5a · ESP com launcher próprio</p>
+        <p class="hero-lead">
+          O <strong>launcher de fora</strong> (chave + política + realmlist) abre o WoW e injeta a DLL.
+          Dentro, um <strong>ESP</strong> desenha boxes, nomes reais, distância, linhas, alvo com pouca vida
+          e fantasmas — com filtro de <strong>só inimigos</strong> e um <strong>Climb</strong> opcional.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="downloads/lunar-esp-injetado.zip" download data-download>⬇ Baixar Injetado</a>
+          <a class="btn btn-ghost" href="#como-usar">Como usar</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>ESP</b><span>in-process</span></div>
+          <div><b>12</b><span>funções</span></div>
+          <div><b>3.3.5a</b><span>build 12340</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#baixar" aria-label="descer">▾</a>
+    </section>
+
+    <section id="baixar" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">DOWNLOAD · INJETADO</span>
+          <h2>Um pacote: launcher + DLL.</h2>
+          <p>Extraia, abra o launcher, digite a chave e o realmlist, marque o aceite e clique
+            <strong>ENTRAR</strong>. Ele abre o WoW e injeta sozinho.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card card-download card-rogue reveal">
+            <div class="dl-head">
+              <div>
+                <span class="tag">RELEASE · LUNAR ESP</span>
+                <h3>lunar-esp-injetado.zip</h3>
+              </div>
+              <span class="dl-size">37 MB</span>
+            </div>
+            <ul class="check">
+              <li><code>LUNAR-Launcher.exe</code> (fora) com chave + política + realmlist</li>
+              <li><code>lunar_esp_v14.dll</code> + <code>lunar_inject.exe</code> (dentro)</li>
+              <li>Fundo do painel e do livro (<code>.bmp</code>)</li>
+              <li>12 funções: boxes, nomes, HP, distância, linhas, alvo baixo, fantasma, só inimigos, climb…</li>
+              <li>Pasta <code>ativacao_esp</code> + LEIA-ME</li>
+            </ul>
+            <a class="btn btn-gold btn-block" href="downloads/lunar-esp-injetado.zip" download data-download>
+              ⬇ Baixar LUNAR INJETADO
+            </a>
+            <p class="fine">Windows 10/11 · WoW 3.3.5a (12340). SHA256:
+              <code class="sha">84A01B6D4EA12BE31F5AACFED70C976AD6B4F4D4DC0FB43EC860A8F14449664F</code></p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Chaves (ativação local)</h3>
+            <p class="fine">Use a <strong>master</strong> ou uma das chaves abaixo. A licença é gravada no seu
+              PC; nada é enviado para a internet.</p>
+            <div class="keys-grid">
+              <div>
+                <span class="kicker" style="font-size:10px">MASTER</span>
+                <div class="key-box">
+                  <code id="injMaster">LUNAR-ESP-VIP-2026</code>
+                  <button class="copy" type="button" data-copy="injMaster">copiar</button>
+                </div>
+              </div>
+              <div>
+                <span class="kicker" style="font-size:10px">CHAVE 1</span>
+                <div class="key-box">
+                  <code id="injKey1">ESP-EEH6-WATV-BS8G</code>
+                  <button class="copy" type="button" data-copy="injKey1">copiar</button>
+                </div>
+              </div>
+              <div>
+                <span class="kicker" style="font-size:10px">CHAVE 2</span>
+                <div class="key-box">
+                  <code id="injKey2">ESP-77H2-2DYA-VH2X</code>
+                  <button class="copy" type="button" data-copy="injKey2">copiar</button>
+                </div>
+              </div>
+              <div>
+                <span class="kicker" style="font-size:10px">CHAVE 3</span>
+                <div class="key-box">
+                  <code id="injKey3">ESP-FWVG-M734-JPBS</code>
+                  <button class="copy" type="button" data-copy="injKey3">copiar</button>
+                </div>
+              </div>
+            </div>
+            <p class="fine" style="margin-top:12px">Revogar chave = remover a linha dela em
+              <code>ativacao_esp\chaves.txt</code>. A master está em
+              <code>CHAVES-DO-DONO.txt</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-usar" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">PASSO A PASSO</span>
+          <h2>Do ZIP ao primeiro box.</h2>
+          <p>Leva 3 minutos. Faça na ordem.</p>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span>01</span><div><h3>Baixe e extraia</h3><p>Baixe <code>lunar-esp-injetado.zip</code> e extraia numa pasta sua (não rode de dentro do ZIP).</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Abra o launcher</h3><p>Duplo-clique em <code>LUNAR-Launcher.exe</code>. É a janela de fora com a arte do WoW.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Chave + política</h3><p>Digite a chave (master ou uma da página), marque <strong>“li e aceito a política”</strong>.</p></div></li>
+          <li class="reveal"><span>04</span><div><h3>Realmlist + pasta do WoW</h3><p>Confira o <strong>realmlist</strong> (servidor) e a <strong>pasta do WoW</strong>. Ele já detecta e preenche os dois.</p></div></li>
+          <li class="reveal"><span>05</span><div><h3>ENTRAR</h3><p>Clique em <strong>ENTRAR</strong>. Ele grava o realmlist, abre o <code>Wow.exe</code> (se preciso) e injeta o ESP.</p></div></li>
+          <li class="reveal"><span>06</span><div><h3>Dentro do jogo</h3><p>O painel <strong>LUNAR ESP</strong> abre sozinho. <code>INSERT</code> mostra/esconde. Cada toggle tem um “livro” explicando.</p></div></li>
+          <li class="reveal"><span>07</span><div><h3>Ajuste</h3><p>Deixe <strong>Só inimigos</strong> ligado no BG. <strong>Alvo baixo</strong> marca ≤3000 HP em roxo. <strong>Climb</strong> liga o patch de subir parede (use longe dos olhos).</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="funcoes" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">O QUE DESENHA</span>
+          <h2>As 12 funções do ESP.</h2>
+          <p>Tudo lido do próprio cliente, atualizando a cada frame.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature reveal"><h3>Boxes</h3><p>Caixa em volta de cada inimigo.</p></div>
+          <div class="feature reveal"><h3>Nomes</h3><p>Nome real + nível (tabela de nomes do cliente).</p></div>
+          <div class="feature reveal"><h3>HP</h3><p>Barra de vida por cima da caixa.</p></div>
+          <div class="feature reveal"><h3>Distância</h3><p>Jardas; verde quando ≤5 yd (melee).</p></div>
+          <div class="feature reveal"><h3>Linhas</h3><p>Linha saindo de você até cada alvo.</p></div>
+          <div class="feature reveal"><h3>Vida baixa</h3><p>≤35% fica vermelho forte.</p></div>
+          <div class="feature reveal"><h3>Fantasma</h3><p>Última posição de quem sumiu (10s), em roxo.</p></div>
+          <div class="feature reveal"><h3>Só inimigos</h3><p>Filtra pelo time; aliados não aparecem.</p></div>
+          <div class="feature reveal"><h3>Alvo baixo</h3><p>≤3000 HP em roxo + alerta no topo.</p></div>
+          <div class="feature reveal"><h3>Climb</h3><p>Patch de movimento: sobe encosta/parede.</p></div>
+          <div class="feature reveal"><h3>Só players / visíveis</h3><p>Tira NPC; e opção de só renderizados.</p></div>
+          <div class="feature reveal"><h3>Range</h3><p>Distância máxima (9999 = todos que o cliente conhece).</p></div>
+        </div>
+        <div class="shots">
+          <figure class="shot reveal"><img src="assets/injetado-launcher.png" alt="Launcher do LUNAR INJETADO"><figcaption>Launcher (fora): chave + política + realmlist</figcaption></figure>
+          <figure class="shot reveal"><img src="assets/injetado-painel.png" alt="Painel do ESP"><figcaption>Painel (dentro): toggles e Range</figcaption></figure>
+          <figure class="shot reveal"><img src="assets/injetado-livro.png" alt="Livro explicando a função"><figcaption>Livro: explica cada função</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="externo-vs-injetado" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">EXTERNAL × INJETADO</span>
+          <h2>Qual a diferença?</h2>
+          <p>Os dois são para servidor privado 3.3.5a. Mudam a forma de funcionar e o tipo de risco.</p>
+        </div>
+        <div class="card reveal">
+          <table class="compare">
+            <thead>
+              <tr><th>Critério</th><th>External (Rogue / Anti-AFK / Climb)</th><th>Injetado (ESP)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><b>Como funciona</b></td><td>Processo separado lê/escreve a memória via <code>ntdll</code>. Não entra no jogo.</td><td>Uma DLL <strong>dentro do Wow.exe</strong>, hook no D3D9, desenha por cima.</td></tr>
+              <tr><td><b>Movimento</b></td><td>Teleport/anti-AFK/climb (altera posição/ações).</td><td>Não altera nada… <em>exceto</em> se você ligar o <strong>Climb</strong>.</td></tr>
+              <tr><td><b>Detecção de módulo</b></td><td>Não injeta: o servidor não vê o processo.</td><td>Injeção de DLL <strong>pode</strong> ser vista se o servidor escanear módulos (raro em 3.3.5a privado; a maioria não usa Warden).</td></tr>
+              <tr><td><b>Risco principal</b></td><td>Comportamento (teleport) + report/GM.</td><td>Report/GM + anticheat de módulo; <strong>Climb</strong> adiciona risco de movimento.</td></tr>
+              <tr><td><b>Melhor uso</b></td><td>Farm, teleporte, subir parede.</td><td><strong>Visão</strong> de inimigos, alvo baixo, linhas, filtro de time.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="risco" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">DETECÇÃO E RISCO</span>
+          <h2>Dá ban? Pode usar tranquilo?</h2>
+          <p>Transparência total: <strong>não existe 100% indetectável</strong>. Entenda onde está o risco.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card card-good reveal">
+            <h3>O que o servidor não vê (só visual)</h3>
+            <ul class="list-good">
+              <li>O overlay (boxes/nomes/linhas) não altera personagem nem manda nada pela rede.</li>
+              <li>Informação não muda seu dano/velocidade — o servidor calcula tudo.</li>
+              <li>A chave e a licença são locais; nada sai do seu PC.</li>
+            </ul>
+          </article>
+          <article class="card card-bad reveal">
+            <h3>O que pega / dá problema</h3>
+            <ul class="list-bad">
+              <li><strong>Injeção de DLL:</strong> se o servidor tiver anticheat que escaneia módulos, pode detectar. Em privado 3.3.5a é raro, mas existe.</li>
+              <li><strong>Report / GM:</strong> reagir a info oculta (wallhack) chama atenção; GM vendo ou jogador reportando pode dar ban.</li>
+              <li><strong>Climb:</strong> é movimento — subir parede na frente dos outros é o maior risco social/servidor.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="card card-mit reveal">
+          <h3>Como usar com o menor risco</h3>
+          <div class="grid-4">
+            <div><b>Visual</b><span>boxes/nomes/linhas: menor risco (só info)</span></div>
+            <div><b>Só inimigos</b><span>deixe ligado no BG</span></div>
+            <div><b>Climb</b><span>suba longe de gente/GM</span></div>
+            <div><b>Discrição</b><span>não reaja na frente de todos</span></div>
+          </div>
+          <p class="fine">Resumo honesto: o <strong>ESP de informação</strong> é o mais “tranquilo” (não mexe em movimento).
+            O <strong>Climb</strong> é o mais arriscado (movimento). Não é 100% indetectável — use em servidor
+            privado onde você tem permissão. Banimento é possível e a responsabilidade é sua (veja a política).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">FAQ · INJETADO</span>
+          <h2>Perguntas rápidas.</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal"><summary>Preciso do external também?</summary><p>Não. O injetado é independente: launcher + DLL. O external (Rogue/Anti-AFK/Climb) é outro pacote, na aba External.</p></details>
+          <details class="reveal"><summary>Funciona em qualquer servidor 3.3.5a?</summary><p>Feito para build 12340. O launcher grava o realmlist que você informar e injeta no <code>Wow.exe</code>. Servidores com client muito modificado podem precisar de ajuste.</p></details>
+          <details class="reveal"><summary>O launcher abre o jogo sozinho?</summary><p>Sim. Se o WoW não estiver aberto ele abre; se já estiver, ele só injeta. Em ambos grava o realmlist antes.</p></details>
+          <details class="reveal"><summary>Preciso instalar Python?</summary><p>Não. O launcher é um <code>.exe</code> standalone (sem Python). Basta extrair e rodar.</p></details>
+          <details class="reveal"><summary>É vírus?</summary><p>O pacote tem o launcher (.exe), a DLL do ESP e o injetor. O código-fonte do launcher vai junto em <code>launcher-src</code> pra você inspecionar. Nada é enviado para a internet.</p></details>
+          <details class="reveal"><summary>Posso usar o Climb num lugar cheio?</summary><p>Não recomendado. Subir parede na frente de jogadores/GM é o maior risco de report/ban. Use longe dos olhos e desligue quando não precisar.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="brand"><span class="brand-mark">◆</span><span class="brand-text">LUNAR <em>injetado</em></span></div>
+        <p>WoW 3.3.5a · Wrath of the Lich King · private server. Uso por sua conta e risco.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">External</a>
+        <a href="https://github.com/ronilsondesouza045-beep/lunar-external" target="_blank" rel="noopener">GitHub</a>
+        <a href="downloads/lunar-esp-injetado.zip" download>Download</a>
+        <a href="#hero">Topo</a>
+      </div>
+    </div>
+    <div class="wrap legal">
+      <p>World of Warcraft e Wrath of the Lich King são marcas da Blizzard Entertainment.
+        Projeto de fã, sem vínculo com a Blizzard. Use apenas em servidores privados onde você tem permissão.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      function toast(msg) {
+        var t = document.getElementById('toast');
+        if (!t) return;
+        t.textContent = msg; t.classList.add('on');
+        setTimeout(function () { t.classList.remove('on'); }, 2400);
+      }
+      document.querySelectorAll('[data-copy]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var el = document.getElementById(btn.getAttribute('data-copy'));
+          if (!el) return;
+          var text = el.textContent.trim();
+          var done = function () { btn.textContent = 'copiado!'; toast('Chave copiada: ' + text); setTimeout(function () { btn.textContent = 'copiar'; }, 1600); };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done).catch(fallback);
+          } else { fallback(); }
+          function fallback() {
+            try { var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done(); }
+            catch (e) { toast('Selecione a chave manualmente.'); }
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
