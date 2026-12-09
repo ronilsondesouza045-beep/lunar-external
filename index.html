@@ -38,7 +38,7 @@
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-inner">
-        <span class="badge">ESTAÇÃO GRATUITA · v4.0</span>
+        <span class="badge">ESTAÇÃO GRATUITA · v4.1</span>
         <h1>LUNAR <span>EXTERNAL</span></h1>
         <p class="hero-sub">World of Warcraft 3.3.5a · Wrath of the Lich King · Private Server</p>
         <p class="hero-lead">
@@ -133,7 +133,7 @@
           <article class="card card-download card-afk reveal">
             <div class="dl-head">
               <div>
-                <span class="tag">RELEASE · ANTI-AFK</span>
+                <span class="tag">RELEASE · ANTI-AFK · v1.2</span>
                 <h3>lunar-antiafk.zip</h3>
               </div>
               <span class="dl-size">41 MB</span>
@@ -141,7 +141,7 @@
             <ul class="check">
               <li>App <code>LUNAR-AntiAFK.exe</code> (sem Python)</li>
               <li>Aba só <strong>AFK</strong> (<code>LUNAR-Tabs.exe --afk</code>)</li>
-              <li>C/P 20–50s + micro W/S 45 ms</li>
+              <li>C/P 20–50s + <strong>click em BG</strong> (sem mover)</li>
               <li>Pasta <code>ativacao_afk</code> + política</li>
             </ul>
             <div class="key-box afk-key">
@@ -152,7 +152,7 @@
               ⬇ Baixar Anti-AFK
             </a>
             <p class="fine">Windows 10/11 (<strong>sem Python</strong>), WoW 3.3.5a. SHA256:
-              <code class="sha">E19A230D8C61CC0F85A2BFD17B78172F0CAD6978FF0B60CF4AFD692BF54F45AD</code></p>
+              <code class="sha">F8D4CC0A81F6AB63488A9BC925B5CFB94D8530A6FABF12E817A2638DE5EEB419</code></p>
           </article>
 
           <article class="card card-download card-wide card-climb reveal">
@@ -273,20 +273,22 @@
           <span class="kicker">NOVO · EXTERNAL SEPARADO</span>
           <h2>LUNAR ANTI-AFK.</h2>
           <p>Um external separado, com painel próprio, pra você não cair por inatividade.
-            Sem pulo: ele abre e fecha o painel de personagem (C) ou spellbook (P) a cada 20–50s.</p>
+            Sem pulo e sem mover o boneco: ele abre e fecha o painel de personagem (C) ou
+            spellbook (P) a cada 20–50s e, com o jogo em segundo plano, faz um clique real
+            no topo do viewport (foco breve e devolve o foco).</p>
         </div>
         <div class="afk-grid">
           <div class="afk-copy reveal">
             <div class="afk-tags">
               <span class="pill">C / P a cada 20–50s</span>
-              <span class="pill">micro-move em BG</span>
+              <span class="pill">click em BG</span>
               <span class="pill">sem injeção</span>
             </div>
             <ul class="check">
               <li><strong>Anti-AFK real:</strong> dois toques em C/P abrem e fecham o painel, resetando o idle sem mover o boneco.</li>
-              <li><strong>Micro-move em BG:</strong> W/S de 45 ms (opcional) gera pacote de movimento e volta ao lugar.</li>
+              <li><strong>Click em BG:</strong> clique esquerdo real no topo do viewport com o jogo em segundo plano — foco breve, clique e foco de volta. Sem movimento do personagem.</li>
               <li><strong>48h+:</strong> roda em loop enquanto o jogo e o PC estiverem abertos. Log em <code>AntiAFKLog.txt</code>.</li>
-              <li><strong>Painel próprio:</strong> fundo do Lich King, INICIAR/PARAR, ciclos, próxima ação e log.</li>
+              <li><strong>Painel compacto:</strong> 330×510, fundo do Lich King, INICIAR/PARAR, ciclos, próxima ação e log.</li>
               <li><strong>Chave própria:</strong> ativação separada da do rogue.</li>
             </ul>
             <div class="key-box afk-key">
@@ -299,8 +301,8 @@
             </div>
             <p class="fine">Requisitos: Windows 10/11 (<strong>sem Python</strong>), WoW 3.3.5a.
               Rode <code>LUNAR-AntiAFK.exe</code> e ative com a chave acima. SHA256 do ZIP:
-              <code class="sha">E19A230D8C61CC0F85A2BFD17B78172F0CAD6978FF0B60CF4AFD692BF54F45AD</code></p>
-            <p class="fine">Não é 100% indetectável: um GM pode ver o painel C/P abrir/fechar ou o micro-passo.
+              <code class="sha">F8D4CC0A81F6AB63488A9BC925B5CFB94D8530A6FABF12E817A2638DE5EEB419</code></p>
+            <p class="fine">Não é 100% indetectável: um GM pode ver o painel C/P abrir/fechar ou o clique.
               Use em servidor privado onde você tem permissão. Não reconecta se a rede/servidor cair —
               só evita o kick por inatividade.</p>
           </div>
@@ -419,7 +421,7 @@
               <li><strong>Anticheat</strong>: módulos tipo PassiveAnticheat/mod-anticheat logam, kickam ou banem.</li>
               <li><strong>GM e reports</strong>: alguém vendo você aparecer atrás do alvo.</li>
               <li><strong>Padrão</strong>: teleportar toda hora no mesmo alvo chama atenção.</li>
-              <li><strong>Anti-AFK</strong>: input de UI a cada 20–50s; um GM pode ver o C/P abrir/fechar ou o micro-passo.</li>
+              <li><strong>Anti-AFK</strong>: input de UI a cada 20–50s; um GM pode ver o C/P abrir/fechar ou o clique em BG.</li>
             </ul>
           </article>
         </div>
@@ -514,10 +516,19 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="kicker">ATUALIZAÇÃO</span>
-          <h2>v4.0</h2>
+          <h2>v4.1</h2>
           <p>O que mudou nesta versão.</p>
         </div>
         <div class="grid-2">
+          <article class="card reveal">
+            <h3>v4.1 · ANTI-AFK 1.2</h3>
+            <ul class="check">
+              <li><strong>Painel compacto:</strong> 330×510 (antes 380×620), mesma arte e layout reorganizado.</li>
+              <li><strong>Micro-move removido:</strong> o W/S de 45 ms saiu do código e do painel.</li>
+              <li><strong>Click em BG:</strong> clique esquerdo real no topo do viewport com foco breve e devolução do foco. Sem mover o personagem.</li>
+              <li>C/P em segundo plano por <code>PostMessage</code>; ativação e política na v1.2.</li>
+            </ul>
+          </article>
           <article class="card reveal">
             <h3>v4.0 · LUNAR INJETADO</h3>
             <ul class="check">
@@ -543,8 +554,8 @@
           </article>
           <article class="card reveal">
             <h3>Anti-AFK C/P</h3>
-            <p>External separado com painel próprio: C/P a cada 20–50s, micro-move W/S de 45 ms
-              em BG, sem pulo. Chave própria.</p>
+            <p>External separado com painel próprio: C/P a cada 20–50s. Na v1.2 o micro-passo
+              saiu e entrou o click em BG, sem mover o personagem. Chave própria.</p>
           </article>
           <article class="card reveal">
             <h3>Addon PlayerModel</h3>
